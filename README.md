@@ -4,6 +4,11 @@ A [Poja](https://poja.io) starter template with **SQS-powered async email sendin
 
 → **[Full guide on docs.poja.io](https://docs.poja.io/docs/hello-world-but-with-asynchronous-reply-by-email)**
 
+Or hit the `Deploy to Poja` button to **deploy this template on your account** : 
+
+
+[![Deploy on Poja](https://img.shields.io/badge/Deploy%20On%20Poja-007BFF?style=for-the-badge)](https://console.poja.io/applications/create/clone/?templateId=84df308f-8da6-4b70-a83f-0b146b1b8e5f)
+
 ---
 
 ### What you get
